@@ -162,31 +162,28 @@ These screenshots demonstrate the complete AWS EC2 website deployment process.
 
 01 — AWS EC2 Instance
 
-"EC2 Instance" (screenshots/01-ec2.png)
-
+![EC2 Screenshot](https://raw.githubusercontent.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting/main/screenshots/01-ec2.png)
 02 — Ubuntu Package Update
 
-"Ubuntu Update" (screenshots/02-apt-update.png)
-
+![Ubuntu Update](https://raw.githubusercontent.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting/main/screenshots/02-apt-update.png)
 03 — Nginx Installation
 
-"Nginx Installation" (screenshots/03-nginx-install.png)
+![Nginx Installation](https://raw.githubusercontent.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting/main/screenshots/03-nginx-install.png)
 
 04 — Nginx Service Status
 
-"Nginx Status" (screenshots/04-nginx-status.png)
+![Nginx Status](https://raw.githubusercontent.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting/main/screenshots/04-nginx-status.png)
 
 05 — Git Installation and Repository Cloning
 
-"Git Clone" (screenshots/05-git-clone-files.png)
+![Git Clone](https://raw.githubusercontent.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting/main/screenshots/05-git-clone-files.png)
 
 06 — Website Deployment
 
-"Website Deployment" (screenshots/06-deployment.png)
+![Website Deployment](https://raw.githubusercontent.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting/main/screenshots/06-deployment.png)
 
 07 — Live Portfolio Website
-
-"Live Website" (screenshots/07-website.png)
+![Live Website](https://raw.githubusercontent.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting/main/screenshots/07-website.png)
 
 ---
 
