@@ -113,9 +113,9 @@ Step 8: Access the Website
 
 Open the EC2 public IPv4 address in a web browser:
 
-http://YOUR_EC2_PUBLIC_IP
+http://http://3.110.177.114/
 
-Replace "YOUR_EC2_PUBLIC_IP" with the public IPv4 address of your running EC2 instance.
+
 
 7. Security Group Configuration
 
