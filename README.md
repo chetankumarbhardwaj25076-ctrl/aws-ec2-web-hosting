@@ -1,89 +1,199 @@
-# aws-ec2-web-hosting
-A beginner-friendly project to build a website using HTML, CSS and JavaScript, manage the source code with GitHub, and deploy it on an Amazon EC2 Linux server using Nginx
-AWS EC2 Web Hosting
+AWS EC2 Website Hosting Project
 
-Project Overview
+1. Project Overview
 
-This project demonstrates how to create and deploy a website on an Amazon EC2 Linux virtual server.
+This project demonstrates how to deploy and host a personal portfolio website on Amazon Web Services (AWS) using an EC2 virtual server.
 
-The website will be developed using HTML, CSS, and JavaScript. Git and GitHub will be used for source-code management. Amazon EC2 will provide the virtual server, and Nginx will be used as the web server.
+The website is developed using HTML, CSS and JavaScript. It is hosted on an Ubuntu Linux EC2 instance using the Nginx web server.
 
-Project Objective
+The main objective is to understand cloud computing, Linux server management, web hosting and website deployment.
 
-The main objective is to understand how a website can be hosted on a cloud-based Linux server and made accessible through a public IP address.
+2. Project Objectives
 
-Technologies Used
+- Create a personal portfolio website.
+- Store and manage source code using GitHub.
+- Launch an Ubuntu Linux EC2 instance.
+- Connect to the EC2 instance using EC2 Instance Connect.
+- Install and configure the Nginx web server.
+- Deploy website files from GitHub to the EC2 server.
+- Access the hosted website using its public IPv4 address.
 
-- HTML5
-- CSS3
-- JavaScript
-- Git
-- GitHub
-- Linux (Ubuntu)
-- Amazon EC2
-- Nginx
+3. Technologies Used
 
-Planned Features
+Technology| Purpose
+HTML5| Website structure
+CSS3| Website styling
+JavaScript| Website interactivity
+Ubuntu Linux| EC2 operating system
+Amazon EC2| Cloud virtual server
+Nginx| Web server
+Git| Version control
+GitHub| Source code hosting
 
-- Responsive website design
-- Navigation menu
-- Home page
-- About section
-- Projects section
-- Contact section
-- Website deployment on Amazon EC2
-- Public website access through an EC2 address
+4. Website Features
 
-Planned Project Structure
+- Personal introduction and About section
+- Skills and technology section
+- Projects showcase
+- Responsive website layout
+- HTML, CSS and JavaScript implementation
+
+5. Project Folder Structure
 
 aws-ec2-web-hosting/
 │
 ├── index.html
 ├── style.css
 ├── script.js
-├── assets/
-│
 ├── README.md
-└── .gitignore
+│
+└── screenshots/
 
-Development Plan
+6. AWS EC2 Deployment Process
 
-1. Create the GitHub repository.
-2. Develop the website using HTML, CSS, and JavaScript.
-3. Test the website locally.
-4. Upload and manage the source code using Git and GitHub.
-5. Launch an Ubuntu EC2 instance.
-6. Connect securely to the EC2 instance.
-7. Install and configure Nginx.
-8. Deploy the website files.
-9. Configure HTTP access.
-10. Test the website using the EC2 public address.
+Step 1: Launch EC2 Instance
 
-AWS Service
+- Open the AWS Management Console.
+- Navigate to Amazon EC2.
+- Launch an Ubuntu Linux instance.
+- Configure the network and security group.
+- Connect using EC2 Instance Connect.
 
-Amazon Elastic Compute Cloud (Amazon EC2)
+Step 2: Update Ubuntu
 
-EC2 will be used to run a Linux virtual server that hosts the website.
+sudo apt update
 
-Learning Outcomes
+Step 3: Install Nginx
 
-- Understanding Git and GitHub
-- Understanding Linux commands
-- Learning about virtual machines
-- Connecting securely to a cloud server
-- Installing and configuring a web server
-- Hosting a website on Amazon EC2
-- Understanding AWS security groups and HTTP access
+sudo apt install nginx -y
 
-Project Status
+Start Nginx:
 
-Currently in the repository setup and development planning stage.
+sudo systemctl enable --now nginx
 
-Deployment details, screenshots, and the public website address will be added after successful deployment.
+Check Nginx status:
 
-Future Improvements
+sudo systemctl status nginx
 
-- Improve website responsiveness.
-- Add more interactive JavaScript features.
-- Improve website accessibility.
-- Add screenshots and deployment documentation.
+Step 4: Install Git
+
+sudo apt install git -y
+
+Check Git installation:
+
+git --version
+
+Step 5: Clone GitHub Repository
+
+git clone https://github.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting.git
+
+Open the project directory:
+
+cd aws-ec2-web-hosting
+
+Step 6: Deploy Website Files
+
+Copy website files to the Nginx web directory:
+
+sudo cp index.html style.css script.js /var/www/html/
+
+Remove the default Nginx welcome page:
+
+sudo rm -f /var/www/html/index.nginx-debian.html
+
+Step 7: Test Nginx Configuration
+
+sudo nginx -t
+
+Reload Nginx:
+
+sudo systemctl reload nginx
+
+Step 8: Access the Website
+
+Open the EC2 public IPv4 address in a web browser:
+
+http://YOUR_EC2_PUBLIC_IP
+
+Replace "YOUR_EC2_PUBLIC_IP" with the public IPv4 address of your running EC2 instance.
+
+7. Security Group Configuration
+
+Rule| Port| Purpose
+SSH| 22| Secure server connection
+HTTP| 80| Website access
+
+SSH access is restricted to the appropriate EC2 Instance Connect network range.
+
+HTTP access is configured to allow visitors to open the website.
+
+8. Screenshots and Project Demonstration
+
+Screenshots of the following project stages will be added later:
+
+1. EC2 instance running.
+2. Ubuntu terminal and system update.
+3. Nginx installation.
+4. Nginx service status.
+5. Git installation.
+6. GitHub repository cloning.
+7. Website project files.
+8. Website deployment commands.
+9. Nginx configuration test.
+10. Final website running in the browser.
+
+9. How to Run Locally
+
+Clone the repository:
+
+git clone https://github.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting.git
+
+Open the project folder and launch "index.html" in a web browser.
+
+10. Current Deployment Status
+
+- Website source code uploaded to GitHub.
+- Ubuntu EC2 instance launched.
+- Nginx installed and running.
+- Git installed.
+- GitHub repository cloned successfully.
+- Website files deployed to the Nginx web directory.
+- Website accessible through the EC2 public IPv4 address over HTTP.
+
+Note: HTTPS/SSL has not been configured yet. The EC2 instance must be running for the website to remain accessible. Its public IPv4 address may change after stopping and starting the instance.
+
+11. Learning Outcomes
+
+Through this project, I learned:
+
+- Basics of Amazon EC2 and cloud computing.
+- How to launch and manage a Linux virtual machine.
+- Basic Linux terminal commands.
+- How to install and manage Nginx.
+- How to use Git and GitHub.
+- How to deploy a website on an AWS EC2 instance.
+- How to configure security groups and HTTP access.
+
+12. Future Improvements
+
+- Configure HTTPS using an SSL certificate and domain name.
+- Set up automatic deployment from GitHub.
+- Configure a custom domain.
+- Improve server security and monitoring.
+- Add more interactive website features.
+
+13. Repository Information
+
+Project Name: AWS EC2 Website Hosting
+
+GitHub Repository: https://github.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting
+
+Technologies: HTML, CSS, JavaScript, Ubuntu Linux, Nginx, AWS EC2 and GitHub.
+
+Project Level: Beginner
+
+Project Status: Main deployment completed.
+
+---
+
+Created as a practical learning project to understand website hosting using Amazon Web Services (AWS).
