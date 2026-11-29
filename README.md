@@ -158,7 +158,7 @@ Note: This is the public IP recorded during deployment. The address may change i
 
 📸 Project Screenshots
 
-The following screenshots document the actual implementation and deployment process.
+These screenshots demonstrate the complete AWS EC2 website deployment process.
 
 01 — AWS EC2 Instance
 
