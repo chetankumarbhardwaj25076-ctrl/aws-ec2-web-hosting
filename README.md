@@ -172,8 +172,8 @@ These screenshots demonstrate the complete AWS EC2 website deployment process.
 
 04 — Nginx Service Status
 
-![Nginx Status](https://raw.githubusercontent.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting/main/screenshots/04-nginx-status.png)
-
+![Nginx Status](
+screenshots/04-niginx-status.png)
 05 — Git Installation and Repository Cloning
 
 ![Git Clone](https://raw.githubusercontent.com/chetankumarbhardwaj25076-ctrl/aws-ec2-web-hosting/main/screenshots/05-git-clone-files.png)
