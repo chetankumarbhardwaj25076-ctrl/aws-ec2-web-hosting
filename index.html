@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chetan Kumar Bhardwaj - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Navigation Bar (Tasks 1 & 2) -->
+  <nav id="home">
+    <div class="profile_name">
+      Chetan Kumar Bhardwaj
+      <div class="contact_info">
+        <img src="https://img.icons8.com/ios-filled/24/ffffff/new-post.png" alt="Email Icon" />
+        2630btech1775@kiet.edu
+      </div>
+      <div class="contact_info">
+        <img src="https://img.icons8.com/ios-filled/24/ffffff/phone.png" alt="Phone Icon" />
+        +91 8679445297
+      </div>
+    </div>
+
+    <div class="topdiv">
+      <a class="topmenu" href="#about-me">About Me</a>
+      <a class="topmenu" href="#skills">Skills</a>
+      <a class="topmenu" href="#projects">Projects</a>
+      <a class="topmenu" href="#recommendations">Recommendations</a>
+    </div>
+  </nav>
+
+  <!-- About Me Section (Task 3) -->
+  <section id="about-me" class="container">
+    <div>
+      <img
+        src="https://img.icons8.com/color/256/000000/student-male--v1.png"
+        alt="Profile Illustration"
+        class="profile_image"
+      />
+    </div>
+    <div>
+      <h1>Hi, I'm Chetan Kumar Bhardwaj! 👋</h1>
+      <p>
+        I am a passionate Computer Science student and aspiring Full Stack Developer with hands-on
+        experience building responsive web applications, cloud-integrated backends, and AI-powered tools.
+        I enjoy turning complex problems into clean, interactive user experiences using modern web technologies.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section (Task 4: 5+ Skills with Logos & Experience) -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="all_skills">
+      <div class="skill">
+        <img src="https://img.icons8.com/color/96/000000/html-5--v1.png" alt="HTML5 Logo" />
+        <h6>HTML5</h6>
+        <p>3 years experience</p>
+      </div>
+
+      <div class="skill">
+        <img src="https://img.icons8.com/color/96/000000/css3.png" alt="CSS3 Logo" />
+        <h6>CSS3</h6>
+        <p>3 years experience</p>
+      </div>
+
+      <div class="skill">
+        <img src="https://img.icons8.com/color/96/000000/javascript--v1.png" alt="JavaScript Logo" />
+        <h6>JavaScript</h6>
+        <p>2 years experience</p>
+      </div>
+
+      <div class="skill">
+        <img src="https://img.icons8.com/color/96/000000/react-native.png" alt="React Logo" />
+        <h6>React</h6>
+        <p>2 years experience</p>
+      </div>
+
+      <div class="skill">
+        <img src="https://img.icons8.com/color/96/000000/nodejs.png" alt="Node.js Logo" />
+        <h6>Node.js</h6>
+        <p>1.5 years experience</p>
+      </div>
+
+      <div class="skill">
+        <img src="https://img.icons8.com/color/96/000000/amazon-web-services.png" alt="AWS Logo" />
+        <h6>AWS Cloud</h6>
+        <p>1 year experience</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section (Task 5: 3 Custom Projects) -->
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div id="projects-container" class="projects-container">
+      <div class="project-card">
+        <h3>Krishi Mind AI</h3>
+        <ul>
+          <li>
+            Developed and deployed an AI-powered agricultural assistant mobile and web application to help
+            farmers with crop insights and advisory support.
+          </li>
+        </ul>
+      </div>
+      <hr />
+      <div class="project-card">
+        <h3>Emergency Healthcare Locator</h3>
+        <ul>
+          <li>
+            Designed a real-time healthcare discovery web app displaying nearby hospitals, ICU bed capacity,
+            specialist availability, and blood group stock.
+          </li>
+        </ul>
+      </div>
+      <hr />
+      <div class="project-card">
+        <h3>SmartInbox AI</h3>
+        <ul>
+          <li>
+            Built an intelligent email triage and productivity dashboard integrated with Supabase for
+            automated message categorization and priority alerts.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recommendations Section (Tasks 6 & 7) -->
+  <section id="recommendations">
+    <h2>Recommendations</h2>
+    <div class="all_recommendations" id="all_recommendations">
+      <div class="recommendation">
+        <span>&#8220;</span>
+        Chetan is a quick learner who consistently delivers clean, well-structured front-end interfaces.
+        His ability to integrate cloud services and debug complex UI issues makes him a great asset to any team.
+        <span>&#8221;</span>
+      </div>
+      <div class="recommendation">
+        <span>&#8220;</span>
+        Working with Chetan on web development projects was a seamless experience. He brings strong
+        problem-solving skills, attention to detail, and genuine enthusiasm for modern web standards.
+        <span>&#8221;</span>
+      </div>
+      <div class="recommendation">
+        <span>&#8220;</span>
+        Chetan takes ownership of his work from ideation to deployment. His dedication to building responsive,
+        user-friendly applications sets him apart as a dependable developer.
+        <span>&#8221;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recommendation Form (Tasks 7 & 9) -->
+  <section id="contact">
+    <div class="flex_center">
+      <fieldset>
+        <legend class="introduction">Leave a Recommendation</legend>
+        <input type="text" placeholder="Name (Optional)" id="recommender_name" /> <br />
+        <textarea id="new_recommendation" cols="50" rows="6" placeholder="Message"></textarea>
+        <div class="flex_center">
+          <button id="recommend_btn" onclick="addRecommendation()">Submit</button>
+        </div>
+      </fieldset>
+    </div>
+  </section>
+
+  <!-- Floating Home Icon (Task 8) -->
+  <div class="iconbutton">
+    <a href="#home">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="white" width="32px">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+    </a>
+  </div>
+
+  <!-- Confirmation Pop-up (Task 9) -->
+  <div class="popup" id="popup">
+    <img src="https://img.icons8.com/color/48/000000/checkmark--v1.png" alt="Checkmark" />
+    <h3>Thank you for submitting a recommendation!</h3>
+    <button onclick="showPopup(false)">Ok</button>
+  </div>
+</body>
+</html>
